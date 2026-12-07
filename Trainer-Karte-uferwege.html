@@ -52,6 +52,17 @@ button.it{border:0;color:inherit;font:inherit;cursor:pointer}
 #mm{position:fixed;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);width:120px;height:120px;border-radius:50%;border:3px solid var(--chip);box-shadow:0 2px 8px rgba(0,0,0,.3);pointer-events:none}
 #svb{position:fixed;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);background:var(--chip);color:var(--chip-t);font:700 15px system-ui,sans-serif;padding:10px 14px;border-radius:18px;border:0;cursor:pointer}
 #egb{position:fixed;top:calc(env(safe-area-inset-top,0px) + 232px);right:12px;background:var(--chip);color:var(--chip-t);font:700 15px system-ui,sans-serif;padding:8px 14px;border-radius:18px;border:0;cursor:pointer}
+@media (max-width:600px){
+  #bag,#shop,#arn,#rsb,#dxb,#egb,#svb{font-size:16px;min-height:50px;padding:10px 16px;border-radius:24px}
+  #shop{top:calc(env(safe-area-inset-top,0px) + 66px)}
+  #arn{top:calc(env(safe-area-inset-top,0px) + 122px)}
+  #rsb{top:calc(env(safe-area-inset-top,0px) + 178px)}
+  #dxb{top:calc(env(safe-area-inset-top,0px) + 234px)}
+  #egb{top:calc(env(safe-area-inset-top,0px) + 290px)}
+  #svb{right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px)}
+  .chip{font-size:16px;min-height:46px;padding:10px 15px}
+  .btn{min-height:54px;font-size:18px;padding:15px 20px}
+}
 </style>
 </head>
 <body>
