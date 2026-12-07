@@ -35,7 +35,7 @@ button.it{border:0;color:inherit;font:inherit;cursor:pointer}
 #arr{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);left:12px;display:none;align-items:center;gap:8px;background:var(--chip);color:var(--chip-t);font:700 15px system-ui,sans-serif;padding:8px 14px;border-radius:20px;pointer-events:none}
 #ai{display:inline-block;font-size:20px;color:#4a7fe0}
 #shop{position:fixed;top:calc(env(safe-area-inset-top,0px) + 56px);right:12px;background:var(--chip);color:var(--chip-t);font:700 15px system-ui,sans-serif;padding:8px 14px;border-radius:18px;border:0;cursor:pointer}
-#shop,#arn,#rsb,#dxb,#egb,#svb{min-height:52px;min-width:132px;font-size:17px;padding:11px 16px;box-shadow:0 3px 8px rgba(0,0,0,.14);transition:transform .12s,filter .12s,box-shadow .12s}
+#shop,#arn,#rsb,#dxb,#egb,#svb{min-height:42px;min-width:0;font-size:15px;padding:8px 14px;box-shadow:0 3px 8px rgba(0,0,0,.14);transition:transform .12s,filter .12s,box-shadow .12s}
 #shop:hover,#arn:hover,#rsb:hover,#dxb:hover,#egb:hover,#svb:hover,#shop:focus-visible,#arn:focus-visible,#rsb:focus-visible,#dxb:focus-visible,#egb:focus-visible,#svb:focus-visible{filter:brightness(1.08);transform:translateY(-1px);box-shadow:0 5px 12px rgba(0,0,0,.22);outline:2px solid rgba(74,127,224,.8);outline-offset:2px}
 #rd{position:fixed;inset:0;z-index:7;display:none;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--chip);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--chip-t);font:600 16px system-ui,sans-serif;padding:12px;text-align:center}
 #rd.on{display:flex}
@@ -60,6 +60,11 @@ button.it{border:0;color:inherit;font:inherit;cursor:pointer}
   #dxb{top:calc(env(safe-area-inset-top,0px) + 234px)}
   #egb{top:calc(env(safe-area-inset-top,0px) + 290px)}
   #svb{right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px)}
+  .chip{font-size:16px;min-height:46px;padding:10px 15px}
+  .btn{min-height:54px;font-size:18px;padding:15px 20px}
+}
+@media (pointer:coarse){
+  #bag,#shop,#arn,#rsb,#dxb,#egb,#svb{font-size:17px;min-height:52px;min-width:132px;padding:11px 16px;border-radius:24px}
   .chip{font-size:16px;min-height:46px;padding:10px 15px}
   .btn{min-height:54px;font-size:18px;padding:15px 20px}
 }
